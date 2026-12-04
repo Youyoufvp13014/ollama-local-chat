@@ -25,4 +25,109 @@ function inline(s) {
 }
 
 function renderTable(rows) {
-  const cells = r => r.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map(c => c.tribSgp)°¢6öç7B†VBÒ6VÆÇ2‡&÷w5³Ò“°¢6öç7B&öG’Ò&÷w2ç6Æ–6Rƒ"’æÖ†6VÆÇ2“°¢&WGW&âsÆF—b6Æ73Ò'F&Â#ãÇF&ÆSãÇF†VCãÇG#âr°¢†VBæÖ†‚Óâ#ÇFƒâ"²–æÆ–æR†‚’²#Â÷Fƒâ"’æ¦ö–â‚""’°¢#Â÷G#ãÂ÷F†VCãÇF&öG“â"°¢&öG’æÖ‡"Óâ#ÇG#â"²"æÖ†2Óâ#ÇFCâ"²–æÆ–æR†2’²#Â÷FCâ"’æ¦ö–â‚""’²#Â÷G#â"’æ¦ö–â‚""’°¢#Â÷F&öG“ãÂ÷F&ÆSãÂöF—câ#°§Ğ ¢òò&Æö72FRFW‡FR††÷'26öFR¦gVæ7F–öâ&VæFW%FW‡D&Æö6²‡FW‡B’°¢6öç7BÆ–æW2ÒFW‡Bç7Æ—B‚%Æâ"“°¢ÆWB‡FÖÂÒ""Â’Ò° ¢v†–ÆR†’ÂÆ–æW2æÆVæwF‚’°¢6öç7BÆ–æRÒÆ–æW5¶•Ó° ¢–b‚Æ–æRçG&–Ò‚’’²’²³²6öçF–çVS²Ğ ¢òòF—G&W0¢6öç7B‚Òõâ‚7³ÃgÒ•Ç2²‚â²’BòæW†V2†Æ–æR“°¢–b†‚’°¢6öç7BÇfÂÒÖF‚æÖ–â†…³ÒæÆVæwF‚²"Âb“°¢‡FÖÂ³ÒÆ‚G¶ÇfÇÓâG¶–æÆ–æR†…³%Ò—ÓÂö‚G¶ÇfÇÓæ°¢’²³²6öçF–çVS°¢Ğ ¢òò<:—&FWW ¢–b‚õåÇ2¢ƒó¢×³2Ç×ÅÂ§³2Ç×Å÷³2ÇÒ•Ç2¢BòçFW7B†Æ–æR’’²‡FÖÂ³Ò#Æ‡#â#²’²³²6öçF–çVS²Ğ ¢òòF&ÆVP¢–b‚õåÇ2¥ÇÂâ¥ÇÅÇ2¢BòçFW7B†Æ–æR’bbÆ–æW5¶’²ÒbbõåÇ2¥ÇÅµÇ3§ÂÕÒµÇÅÇ2¢BòçFW7B†Æ–æW5¶’²Ò’’°¢6öç7B&÷w2ÒµÓ°¢v†–ÆR†’ÂÆ–æW2æÆVæwF‚bbõåÇ2¥ÇÂâ¥ÇÅÇ2¢BòçFW7B†Æ–æW5¶•Ò’’²&÷w2çW6‚†Æ–æW5¶•Ò“²’²³²Ğ¢‡FÖÂ³Ò&VæFW%F&ÆR‡&÷w2“²6öçF–çVS°¢Ğ ¢òò6—FF–öà¢–b‚õåÇ2£âòçFW7B†Æ–æR’’°¢6öç7B'VbÒµÓ°¢v†–ÆR†’ÂÆ–æW2æÆVæwF‚bbõåÇ2£âòçFW7B†Æ–æW5¶•Ò’’°¢'VbçW6‚†Æ–æW5¶•Òç&WÆ6R‚õåÇ2£åÇ3òòÂ""’“²’²³°¢Ğ¢‡FÖÂ³Ò#Æ&Æö6·V÷FSâ"²&VæFW%FW‡D&Æö6²†'Vbæ¦ö–â‚%Æâ"’’²#Âö&Æö6·V÷FSâ#°¢6öçF–çVS°¢Ğ ¢òòÆ—7FW0¢–b‚õåÇ2¢ƒó¥²Ò¢µ×ÅÆBµ²â•Ò•Ç2²òçFW7B†Æ–æR’’°¢6öç7B÷&FW&VBÒõåÇ2¥ÆBµ²â•ÕÇ2²òçFW7B†Æ–æR“°¢6öç7B—FV×2ÒµÓ°¢v†–ÆR†’ÂÆ–æW2æÆVæwF‚bbõåÇ2¢ƒó¥²Ò¢µ×ÅÆBµ²â•Ò•Ç2²òçFW7B†Æ–æW5¶•Ò’’°¢ÆWB—FVÒÒÆ–æW5¶•Òç&WÆ6R‚õåÇ2¢ƒó¥²Ò¢µ×ÅÆBµ²â•Ò•Ç2²òÂ""“°¢’²³°¢òòÆ–væW2FR6öçF–çVF–öâ–æFVçL:–W0¢v†–ÆR†’ÂÆ–æW2æÆVæwF‚bbõåÇ7³"ÇÕÅ2òçFW7B†Æ–æW5¶•Ò’b`¢õåÇ2¢ƒó¥²Ò¢µ×ÅÆBµ²â•Ò•Ç2²òçFW7B†Æ–æW5¶•Ò’’°¢—FVÒ³Ò""²Æ–æW5¶•ÒçG&–Ò‚“²’²³°¢Ğ¢—FV×2çW6‚†—FVÒ“°¢Ğ¢6öç7BFrÒ÷&FW&VBò&öÂ"¢'VÂ#°¢‡FÖÂ³ÒÂG·FwÓæ²—FV×2æÖ‡BÓâÆÆ“âG¶–æÆ–æR‡B—ÓÂöÆ“æ’æ¦ö–â‚""’²ÂòG·FwÓæ°¢6öçF–çVS°¢Ğ ¢òò&w&†P¢6öç7B'VbÒµÓ°¢v†–ÆR†’ÂÆ–æW2æÆVæwF‚bbÆ–æW5¶•ÒçG&–Ò‚’b`¢õâ‚7³ÃgÕÇ7ÃåÇ3÷ÅÇ2¢ƒó¥²Ò¢µ×ÅÆBµ²â•Ò•Ç2·ÅÇ2¥ÇÂ’òçFW7B†Æ–æW5¶•Ò’’°¢'VbçW6‚†Æ–æW5¶•Ò“²’²³°¢Ğ¢–b†'VbæÆVæwF‚’‡FÖÀ¬ô€ˆñÀøˆ€¬¥¹±¥¹”¡‰Õ˜¹©½¥¸ ‰q¸ˆ¤¤¹É•Á±…” ½q¸½œ°€ˆñ‰Èøˆ¤€¬€ˆğ½Àøˆì(€€€•±Í”¤¬¬ì(€ô(€É•ÑÕÉ¸¡Ñµ°ì)ô((¼¼¥½ÕÁ”•¸‰±½Ì‘”½‘”€¼Ñ•áÑ”°Ÿ¡É”…ÕÍÍ¤Õ¸‰±½Œ‘”½‘”¹½¸Ñ•Éµ¥»¤€¡ÍÑÉ•…µ¥¹œ¤)™Õ¹Ñ¥½¸ÍÁ±¥Ñ•¹•Ì¡ÍÉŒ¤ì(€½¹ÍĞÁ…ÉÑÌ€ômtì(€½¹ÍĞÉ”€ô€½€¡myq¹t¨¥q¸ü¡mqÍqMt¨ü¤ üéğ¤½œì(€±•Ğ±…ÍĞ€ô€À°´ì(€İ¡¥±”€ ¡´€ôÉ”¹•á•Œ¡ÍÉŒ¤¤€„ôô¹Õ±°¤ì(€€€¥˜€¡´¹¥¹‘•à€ø±…ÍĞ¤Á…ÉÑÌ¹ÁÕÍ ¡ìÑåÁ”è€‰Ñ•áĞˆ°Ñ•áĞèÍÉŒ¹Í±¥”¡±…ÍĞ°´¹¥¹‘•à¤ô¤ì(€€€Á…ÉÑÌ¹ÁÕÍ ¡ìÑåÁ”è€‰½‘”ˆ°±…¹œè€¡µlÅtñğ€ˆˆ¤¹ÑÉ¥´ ¤°½‘”èµlÉtô¤ì(€€€±…ÍĞ€ôÉ”¹±…ÍÑ%¹‘•àì(€€€¥˜€¡µlÁt¹±•¹Ñ €ôôô€À¤É”¹±…ÍÑ%¹‘•à¬¬ì€¼¼…É‘”µ™½Ô…¹Ñ¤µ‰½Õ±”¥¹™¥¹¥”(€ô(€¥˜€¡±…ÍĞ€ğÍÉŒ¹±•¹Ñ ¤Á…ÉÑÌ¹ÁÕÍ ¡ìÑåÁ”è€‰Ñ•áĞˆ°Ñ•áĞèÍÉŒ¹Í±¥”¡±…ÍĞ¤ô¤ì(€É•ÑÕÉ¸Á…ÉÑÌì)ô()™Õ¹Ñ¥½¸É•¹‘•É5…É­‘½İ¸¡ÍÉŒ¤ì(€¥˜€ …ÍÉŒ¤É•ÑÕÉ¸€ˆˆì(€É•ÑÕÉ¸ÍÁ±¥Ñ•¹•Ì¡ÍÉŒ¤¹µ…À¡À€ôøì(€€€¥˜€¡À¹ÑåÁ”€ôôô€‰½‘”ˆ¤ì(€€€€€½¹ÍĞ±…‰•°€ôÀ¹±…¹œñğ€‰½‘”ˆì(€€€€€É•ÑÕÉ¸€œñ‘¥Ø±…ÍÌô‰½‘”ˆøñ‘¥Ø±…ÍÌô‰½‘”µ¡•…ˆøñÍÁ…¸øœ€¬•ÍŒ¡±…‰•°¤€¬€ˆğ½ÍÁ…¸øˆ€¬(€€€€€€€€œñ‰ÕÑÑ½¸±…ÍÌô‰½Áäˆ‘…Ñ„µ½‘”ôˆœ€¬•¹½‘•UI%½µÁ½¹•¹Ğ¡À¹½‘”¤€¬€œˆù½Á¥•Èğ½‰ÕÑÑ½¸øğ½‘¥Øøœ€¬(€€€€€€€€ˆñÁÉ”øñ½‘”øˆ€¬•ÍŒ¡À¹½‘”¹É•Á±…” ½q¸¼°€ˆˆ¤¤€¬€ˆğ½½‘”øğ½ÁÉ”øğ½‘¥Øøˆì(€€€ô(€€€É•ÑÕÉ¸É•¹‘•ÉQ•áÑ	±½¬¡À¹Ñ•áĞ¤ì(€ô¤¹©½¥¸ ˆˆ¤ì)ô(
+  const cells = r => r.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map(c => c.trim());
+  const head = cells(rows[0]);
+  const body = rows.slice(2).map(cells);
+  return '<div class="tbl"><table><thead><tr>' +
+    head.map(h => "<th>" + inline(h) + "</th>").join("") +
+    "</tr></thead><tbody>" +
+    body.map(r => "<tr>" + r.map(c => "<td>" + inline(c) + "</td>").join("") + "</tr>").join("") +
+    "</tbody></table></div>";
+}
+
+// Blocs de texte (hors code)
+function renderTextBlock(text) {
+  const lines = text.split("\n");
+  let html = "", i = 0;
+
+  while (i < lines.length) {
+    const line = lines[i];
+
+    if (!line.trim()) { i++; continue; }
+
+    // Titres
+    const h = /^(#{1,6})\s+(.+)$/.exec(line);
+    if (h) {
+      const lvl = Math.min(h[1].length + 2, 6);
+      html += `<h${lvl}>${inline(h[2])}</h${lvl}>`;
+      i++; continue;
+    }
+
+    // SÃ©parateur
+    if (/^\s*(?:-{3,}|\*{3,}|_{3,})\s*$/.test(line)) { html += "<hr>"; i++; continue; }
+
+    // Tableau
+    if (/^\s*\|.*\|\s*$/.test(line) && lines[i + 1] && /^\s*\|[\s:|-]+\|\s*$/.test(lines[i + 1])) {
+      const rows = [];
+      while (i < lines.length && /^\s*\|.*\|\s*$/.test(lines[i])) { rows.push(lines[i]); i++; }
+      html += renderTable(rows); continue;
+    }
+
+    // Citation
+    if (/^\s*>/.test(line)) {
+      const buf = [];
+      while (i < lines.length && /^\s*>/.test(lines[i])) {
+        buf.push(lines[i].replace(/^\s*>\s?/, "")); i++;
+      }
+      html += "<blockquote>" + renderTextBlock(buf.join("\n")) + "</blockquote>";
+      continue;
+    }
+
+    // Listes
+    if (/^\s*(?:[-*+]|\d+[.)])\s+/.test(line)) {
+      const ordered = /^\s*\d+[.)]\s+/.test(line);
+      const items = [];
+      while (i < lines.length && /^\s*(?:[-*+]|\d+[.)])\s+/.test(lines[i])) {
+        let item = lines[i].replace(/^\s*(?:[-*+]|\d+[.)])\s+/, "");
+        i++;
+        // lignes de continuation indentÃ©es
+        while (i < lines.length && /^\s{2,}\S/.test(lines[i]) &&
+               !/^\s*(?:[-*+]|\d+[.)])\s+/.test(lines[i])) {
+          item += " " + lines[i].trim(); i++;
+        }
+        items.push(item);
+      }
+      const tag = ordered ? "ol" : "ul";
+      html += `<${tag}>` + items.map(t => `<li>${inline(t)}</li>`).join("") + `</${tag}>`;
+      continue;
+    }
+
+    // Paragraphe
+    const buf = [];
+    while (i < lines.length && lines[i].trim() &&
+           !/^(#{1,6}\s|>\s?|\s*(?:[-*+]|\d+[.)])\s+|\s*\|)/.test(lines[i])) {
+      buf.push(lines[i]); i++;
+    }
+    if (buf.length) html += "<p>" + inline(buf.join("\n")).replace(/\n/g, "<br>") + "</p>";
+    else i++;
+  }
+  return html;
+}
+
+// DÃ©coupe en blocs de code / texte, gÃ¨re aussi un bloc de code non terminÃ© (streaming)
+function splitFences(src) {
+  const parts = [];
+  const re = /```([^\n`]*)\n?([\s\S]*?)(?:```|$)/g;
+  let last = 0, m;
+  while ((m = re.exec(src)) !== null) {
+    if (m.index > last) parts.push({ type: "text", text: src.slice(last, m.index) });
+    parts.push({ type: "code", lang: (m[1] || "").trim(), code: m[2] });
+    last = re.lastIndex;
+    if (m[0].length === 0) re.lastIndex++; // garde-fou anti-boucle infinie
+  }
+  if (last < src.length) parts.push({ type: "text", text: src.slice(last) });
+  return parts;
+}
+
+function renderMarkdown(src) {
+  if (!src) return "";
+  return splitFences(src).map(p => {
+    if (p.type === "code") {
+      const label = p.lang || "code";
+      return '<div class="code"><div class="code-head"><span>' + esc(label) + "</span>" +
+        '<button class="copy" data-code="' + encodeURIComponent(p.code) + '">Copier</button></div>' +
+        "<pre><code>" + esc(p.code.replace(/\n$/, "")) + "</code></pre></div>";
+    }
+    return renderTextBlock(p.text);
+  }).join("");
+}
