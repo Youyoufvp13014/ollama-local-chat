@@ -64,8 +64,11 @@ Si un modèle ne rentre pas dans ta carte graphique, Ollama le répartit entre l
 ## 4. Lancer l'interface
 
 ### Windows
-Double-clique sur **`Lancer-Windows.bat`**.
-*(Nécessite Python : https://www.python.org/downloads/ — coche « Add Python to PATH ».)*
+Double-clique sur **`Lancer-Windows.bat`**. C'est tout : rien à installer.
+
+Le lanceur utilise **Windows PowerShell**, présent sur tous les Windows 10 et 11. Aucun droit administrateur demandé, aucune dépendance, aucun compte. Une petite fenêtre noire s'ouvre (c'est normal, elle fait tourner l'interface) et ton navigateur s'ouvre tout seul.
+
+> Si Windows affiche un avertissement bleu « Windows a protégé votre PC » au premier lancement : clique sur **Informations complémentaires** puis **Exécuter quand même**. C'est le réflexe habituel de Windows pour tout fichier téléchargé depuis Internet.
 
 ### macOS / Linux
 ```bash
@@ -73,10 +76,11 @@ chmod +x lancer-mac-linux.sh
 ./lancer-mac-linux.sh
 ```
 
-Le navigateur s'ouvre sur **http://localhost:3000**. Garde la fenêtre du terminal ouverte pendant l'utilisation.
+Le navigateur s'ouvre sur **http://127.0.0.1:3000**. Garde la fenêtre ouverte pendant l'utilisation ; ferme-la pour arrêter.
+Si le port 3000 est déjà pris, le lanceur choisit automatiquement le suivant (3001, 3002…) et ouvre la bonne adresse.
 
 ### Pourquoi un mini-serveur ?
-Si tu ouvres `index.html` par double-clic, l'adresse de la page devient `file://` : pour des raisons de sécurité, le navigateur refuse alors toute connexion vers Ollama. Passer par `http://localhost:3000` règle ça définitivement — c'est la seule raison.
+Si tu ouvres `index.html` par double-clic, l'adresse de la page devient `file://` : pour des raisons de sécurité, le navigateur refuse alors toute connexion vers Ollama. Passer par `http://127.0.0.1:3000` règle ça définitivement — c'est la seule raison.
 
 ---
 
@@ -87,7 +91,9 @@ Si tu ouvres `index.html` par double-clic, l'adresse de la page devient `file://
 | « Ollama hors ligne » | Lance Ollama (`ollama serve` dans un terminal, ou `ollama --version`). Vérifie avec `curl http://localhost:11434/api/tags` |
 | « Aucun modèle installé » | `ollama pull qwen3:8b` puis clique sur ⟳ dans l'interface |
 | Le modèle répond très lentement | Il est trop gros pour ta carte graphique. Prends une taille en dessous dans le tableau |
-| Erreur de connexion alors qu'Ollama tourne | Tu as sûrement ouvert le fichier par double-clic. Utilise le lanceur |
+| Erreur de connexion alors qu'Ollama tourne | Tu as sûrement ouvert `index.html` directement. Passe par le lanceur |
+| La fenêtre noire se ferme aussitôt | Lis le message affiché (souvent : `serveur.ps1` manquant, ou tous les ports occupés) |
+| Rien ne s'ouvre dans le navigateur | Ouvre l'adresse affichée dans la fenêtre noire, à la main |
 | Ollama sur un autre port | Réglages ⚙ → « Adresse d'Ollama » |
 
 ---
@@ -101,7 +107,8 @@ Si tu ouvres `index.html` par double-clic, l'adresse de la page devient `file://
 | `markdown.js` | Le rendu Markdown maison (titres, listes, tableaux, code) |
 | `app.js` | État, sauvegarde de l'historique et rendu de l'interface |
 | `chat.js` | Connexion à Ollama, streaming, bouton stop, réglages |
-| `Lancer-Windows.bat` | Démarrage en un clic sur Windows |
+| `Lancer-Windows.bat` | Démarrage en un clic sur Windows (aucune installation) |
+| `serveur.ps1` | Le mini-serveur local utilisé par le lanceur Windows (PowerShell, fourni avec Windows) |
 | `lancer-mac-linux.sh` | Démarrage sur macOS / Linux |
 | `README.md` | Ce guide |
 
