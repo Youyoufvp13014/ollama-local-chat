@@ -13,7 +13,7 @@ fi
 
 echo ""
 echo "  Interface : http://localhost:3000"
-  echo "  Garde ce terminal ouvert. Ctrl+C pour arrêter."
+echo "  Garde ce terminal ouvert. Ctrl+C pour arrêter."
 echo ""
 
 (
