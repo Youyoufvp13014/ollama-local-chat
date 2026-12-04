@@ -2,6 +2,7 @@
 
 Une interface de chat **propre, rapide et 100 % locale** qui discute avec [Ollama](https://ollama.com).
 Aucun compte, aucune clé API, aucune donnée envoyée sur Internet : le modèle tourne sur ta machine.
+Aucune dépendance, aucun build : du HTML, du CSS et du JavaScript lisible.
 
 ---
 
@@ -10,12 +11,12 @@ Aucun compte, aucune clé API, aucune donnée envoyée sur Internet : le modèle
 - **Chat en streaming** (les mots arrivent au fur et à mesure, comme ChatGPT)
 - **Bouton stop** pour interrompre une génération
 - **Rendu Markdown** propre : titres, listes, tableaux, blocs de code avec bouton *Copier*
-- **Historique sauvegardé** dans ton navigateur (dossiers de conversations, recherche, suppression)
+- **Historique sauvegardé** dans ton navigateur (recherche, suppression)
 - **Sélecteur de modèle** : tous les modèles installés dans Ollama apparaissent, les plus gros en premier
 - **Réglages** : consigne système (personnalité), créativité, adresse d'Ollama
 - **Mobile** : la barre latérale se replie
 
-Ouvre simplement `index.html`… mais **pas par double-clic** (voir plus bas).
+Ouvre `index.html`… mais **pas par double-clic** (voir plus bas).
 
 ---
 
@@ -40,7 +41,7 @@ ollama list
 ## 3. Quel modèle choisir ? (le plus puissant que ton PC supporte)
 
 Les noms évoluent vite — **le tableau ci-dessous reflète les recommandations de fin 2026**.
-Le vrai critère, c'est la mémoire : plus tu as de RAM (ou de VRAM sur la carte graphique), plus tu peux viser gros.
+Le vrai critère, c'est la mémoire : plus tu as de RAM (ou de VRAM disque), plus tu peux viser gros.
 
 | Ta mémoire (RAM / VRAM) | Modèle conseillé | Commande | Taille |
 |---|---|---|---|
@@ -83,7 +84,7 @@ Si tu ouvres `index.html` par double-clic, l'adresse de la page devient `file://
 
 | Problème | Solution |
 |---|---|
-| « Ollama hors ligne » | Lance Ollama (`ollama serve` dans un terminal, ou l'appli). Vérifie avec `curl http://localhost:11434/api/tags` |
+| « Ollama hors ligne » | Lance Ollama (`ollama serve` dans un terminal, ou `ollama --version`). Vérifie avec `curl http://localhost:11434/api/tags` |
 | « Aucun modèle installé » | `ollama pull qwen3:8b` puis clique sur ⟳ dans l'interface |
 | Le modèle répond très lentement | Il est trop gros pour ta carte graphique. Prends une taille en dessous dans le tableau |
 | Erreur de connexion alors qu'Ollama tourne | Tu as sûrement ouvert le fichier par double-clic. Utilise le lanceur |
@@ -95,7 +96,11 @@ Si tu ouvres `index.html` par double-clic, l'adresse de la page devient `file://
 
 | Fichier | Rôle |
 |---|---|
-| `index.html` | Toute l'application (interface + logique) — un seul fichier, aucune dépendance |
+| `index.html` | La page (structure de l'interface) |
+| `styles.css` | Toute l'apparence : thème sombre, messages, code, mobile |
+| `markdown.js` | Le rendu Markdown maison (titres, listes, tableaux, code) |
+| `app.js` | État, sauvegarde de l'historique et rendu de l'interface |
+| `chat.js` | Connexion à Ollama, streaming, bouton stop, réglages |
 | `Lancer-Windows.bat` | Démarrage en un clic sur Windows |
 | `lancer-mac-linux.sh` | Démarrage sur macOS / Linux |
 | `README.md` | Ce guide |
@@ -105,4 +110,4 @@ Si tu ouvres `index.html` par double-clic, l'adresse de la page devient `file://
 ## 7. Vie privée
 
 Aucune requête ne quitte ton ordinateur. Pas de compte, pas de télémétrie, pas d'analytics.
-L'historique est stocké uniquement dans le `localStorage` de ton navigateur (les 60 dernières conversations) — vider les données du site le supprime.
+L'historique est stocké uniquement dans le `localStorage` de ton navigateur (les 60 dernières conversations — vider les données du site le supprime).

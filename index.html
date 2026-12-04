@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Local AI · Ollama</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app">
+  <!-- ================= SIDEBAR ================= -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="dot"></div>
+      <div>
+        <h1>Local AI</h1>
+        <small>propulsé par Ollama</small>
+      </div>
+    </div>
+
+    <button class="newchat" id="newChat">＋ Nouvelle conversation</button>
+    <input class="search" id="search" type="text" placeholder="Rechercher…" autocomplete="off" />
+    <div class="convlist" id="convList"></div>
+
+    <div class="sidefoot">
+      <div class="status" id="status"><span class="pill" id="pill"></span><span id="statusText">Connexion…</span></div>
+      <div style="font-size:11.5px;color:#5d6577">Tout reste sur ton PC.</div>
+    </div>
+  </aside>
+
+  <!-- ================= MAIN ================= -->
+  <main class="main">
+    <div class="topbar">
+      <button class="iconbtn hamburger" id="hamburger" title="Menu">☰</button>
+      <select class="modelsel" id="modelSelect" title="Modèle"></select>
+      <div class="spacer"></div>
+      <button class="iconbtn" id="refresh" title="Recharger les modèles">⟳</button>
+      <button class="iconbtn" id="openSettings" title="Réglages">⚙</button>
+    </div>
+
+    <div class="banner" id="fileBanner">
+      <span>⚠️ Cette page est ouverte comme un simple fichier : le navigateur bloque la connexion à Ollama.
+      Lance <code>Lancer-Windows.bat</code> (ou <code>./lancer-mac-linux.sh</code>) puis ouvre <code>http://localhost:3000</code>.</span>
+    </div>
+
+    <div class="chat" id="chat">
+      <div class="chat-inner" id="chatInner"></div>
+    </div>
+
+    <div class="composer-wrap">
+      <div class="composer">
+        <textarea id="input" rows="1" placeholder="Écris ton message…  (Entrée = envoyer, Maj+Entrée = nouvelle ligne)"></textarea>
+        <button class="send" id="send" title="Envoyer">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+        </button>
+      </div>
+      <div class="hint">L'IA tourne en local · aucune donnée ne sort de ta machine</div>
+    </div>
+
+    <!-- Settings -->
+    <div class="settings" id="settings">
+      <h3>Réglages</h3>
+      <div class="field">
+        <label for="sysPrompt">Consigne système (personnalité)</label>
+        <textarea id="sysPrompt" rows="3" placeholder="Ex. Tu es un assistant technique concis qui répond en français."></textarea>
+      </div>
+      <div class="field">
+        <div class="row"><label for="temp">Créativité</label><span id="tempVal">0.7</span></div>
+        <input id="temp" type="range" min="0" max="1.5" step="0.05" value="0.7" />
+      </div>
+      <div class="field">
+        <label for="apiUrl">Adresse d'Ollama</label>
+        <input id="apiUrl" type="text" value="http://localhost:11434" spellcheck="false" />
+      </div>
+      <button class="iconbtn" id="testConn" style="width:100%;height:36px">Tester la connexion</button>
+    </div>
+  </main>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<!-- Le code est découpé en trois fichiers lisibles, chargés dans cet ordre. -->
+<script src="markdown.js"></script>
+<script src="app.js"></script>
+<script src="chat.js"></script>
+</body>
+</html>
