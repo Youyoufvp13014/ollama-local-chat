@@ -62,7 +62,7 @@ const SUGGESTIONS = [
   "Explique-moi les bases du machine learning simplement",
   "Écris-moi une fonction Python qui trie un dictionnaire",
   "Résume ce texte en 5 points : ",
-  "Donne-moi 10 idefées de noms de marque pour une app de sport"
+  "Donne-moi 10 idées de noms de marque pour une app de sport"
 ];
 
 function currentConv() {
@@ -143,7 +143,7 @@ function renderChat() {
     const hero = document.createElement("div");
     hero.className = "hero";
     hero.innerHTML =
-      '<div class="logo"?↦</div>' +
+      '<div class="logo">✦</div>' +
       "<h2>Ton IA, sur ton PC</h2>" +
       "<p>Aucun compte, aucune limite, rien qui sort de ta machine. Écris ton message pour commencer.</p>" +
       '<div class="chips">' + SUGGESTIONS.map(s =>
