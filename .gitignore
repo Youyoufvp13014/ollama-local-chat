@@ -1,0 +1,24 @@
+# Système / éditeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python (le mini-serveur des lanceurs)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Fichiers locaux / temporaires
+*.log
+.env
+.env.*
+!.env.example
+node_modules/
+
+# Fichiers propres à Freebuff
+.freebuff-project-files.json

@@ -1,2 +1,108 @@
-# ollama-local-chat
-Interface de chat locale, propre et sans compte, pour Ollama. Un seul fichier HTML, aucune dépendance.
+# Local AI — ton IA sur ton PC, sans compte
+
+Une interface de chat **propre, rapide et 100 % locale** qui discute avec [Ollama](https://ollama.com).
+Aucun compte, aucune clé API, aucune donnée envoyée sur Internet : le modèle tourne sur ta machine.
+
+---
+
+## 1. Ce que ça fait
+
+- **Chat en streaming** (les mots arrivent au fur et à mesure, comme ChatGPT)
+- **Bouton stop** pour interrompre une génération
+- **Rendu Markdown** propre : titres, listes, tableaux, blocs de code avec bouton *Copier*
+- **Historique sauvegardé** dans ton navigateur (dossiers de conversations, recherche, suppression)
+- **Sélecteur de modèle** : tous les modèles installés dans Ollama apparaissent, les plus gros en premier
+- **Réglages** : consigne système (personnalité), créativité, adresse d'Ollama
+- **Mobile** : la barre latérale se replie
+
+Ouvre simplement `index.html`… mais **pas par double-clic** (voir plus bas).
+
+---
+
+## 2. Installer Ollama (5 minutes)
+
+1. Va sur **https://ollama.com/download** et installe la version pour Windows / macOS / Linux.
+2. Lance Ollama une fois (il reste ensuite en tâche de fond).
+3. Ouvre un terminal et télécharge un modèle :
+
+```bash
+ollama pull qwen3:8b
+```
+
+Vérifie ce que tu as installé :
+
+```bash
+ollama list
+```
+
+---
+
+## 3. Quel modèle choisir ? (le plus puissant que ton PC supporte)
+
+Les noms évoluent vite — **le tableau ci-dessous reflète les recommandations de fin 2026**.
+Le vrai critère, c'est la mémoire : plus tu as de RAM (ou de VRAM sur la carte graphique), plus tu peux viser gros.
+
+| Ta mémoire (RAM / VRAM) | Modèle conseillé | Commande | Taille |
+|---|---|---|---|
+| 8 Go | Qwen3.5 4B | `ollama pull qwen3.5:4b` | ~4 Go |
+| 16 Go | Qwen3.5 9B / Gemma 4 12B | `ollama pull qwen3.5:9b` | ~7-8 Go |
+| 16 Go (raisonnement) | gpt-oss 20B | `ollama pull gpt-oss:20b` | ~14 Go |
+| 24 Go | Qwen3.8 27B *(le plus complet)* | `ollama pull qwen3.8:27b` | ~18 Go |
+| 24 Go (rapide) | Gemma 4 26B ou Qwen3.6 35B | `ollama pull gemma4:26b` | ~19 Go |
+| 32 Go | Qwen3.6 35B (MoE, très rapide) | `ollama pull qwen3.6:35b` | ~23 Go |
+| 64 Go+ | gpt-oss 120B | `ollama pull gpt-oss:120b` | ~65 Go |
+| Code (24 Go) | Qwen3 Coder 30B | `ollama pull qwen3-coder:30b` | ~19 Go |
+
+**À savoir, sans langue de bois :** un modèle local, même le plus gros, reste en dessous de Claude Opus ou GPT-5.
+La vraie puissance des géants vient de modèles qui demandent des dizaines de GPU. Ici, tu gagnes en **confidentialité, en gratuité et en absence de limites** — pas en QI brut.
+
+Si un modèle ne rentre pas dans ta carte graphique, Ollama le répartit entre le GPU et la RAM : ça marche, juste plus lentement.
+
+---
+
+## 4. Lancer l'interface
+
+### Windows
+Double-clique sur **`Lancer-Windows.bat`**.
+*(Nécessite Python : https://www.python.org/downloads/ — coche « Add Python to PATH ».)*
+
+### macOS / Linux
+```bash
+chmod +x lancer-mac-linux.sh
+./lancer-mac-linux.sh
+```
+
+Le navigateur s'ouvre sur **http://localhost:3000**. Garde la fenêtre du terminal ouverte pendant l'utilisation.
+
+### Pourquoi un mini-serveur ?
+Si tu ouvres `index.html` par double-clic, l'adresse de la page devient `file://` : pour des raisons de sécurité, le navigateur refuse alors toute connexion vers Ollama. Passer par `http://localhost:3000` règle ça définitivement — c'est la seule raison.
+
+---
+
+## 5. Dépannage
+
+| Problème | Solution |
+|---|---|
+| « Ollama hors ligne » | Lance Ollama (`ollama serve` dans un terminal, ou l'appli). Vérifie avec `curl http://localhost:11434/api/tags` |
+| « Aucun modèle installé » | `ollama pull qwen3:8b` puis clique sur ⟳ dans l'interface |
+| Le modèle répond très lentement | Il est trop gros pour ta carte graphique. Prends une taille en dessous dans le tableau |
+| Erreur de connexion alors qu'Ollama tourne | Tu as sûrement ouvert le fichier par double-clic. Utilise le lanceur |
+| Ollama sur un autre port | Réglages ⚙ → « Adresse d'Ollama » |
+
+---
+
+## 6. Fichiers
+
+| Fichier | Rôle |
+|---|---|
+| `index.html` | Toute l'application (interface + logique) — un seul fichier, aucune dépendance |
+| `Lancer-Windows.bat` | Démarrage en un clic sur Windows |
+| `lancer-mac-linux.sh` | Démarrage sur macOS / Linux |
+| `README.md` | Ce guide |
+
+---
+
+## 7. Vie privée
+
+Aucune requête ne quitte ton ordinateur. Pas de compte, pas de télémétrie, pas d'analytics.
+L'historique est stocké uniquement dans le `localStorage` de ton navigateur (les 60 dernières conversations) — vider les données du site le supprime.
